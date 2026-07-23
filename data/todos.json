@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "text": "Welcome to your Todo app!",
+    "completed": false,
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "text": "Try adding a new todo below",
+    "completed": false,
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "text": "Click a todo to mark it complete",
+    "completed": true,
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  }
+]
